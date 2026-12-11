@@ -113,7 +113,7 @@ Cuando los servicios estén configurados, realizaremos pruebas para verificar su
 
 Guardaremos capturas y resultados para justificar las pruebas realizadas y detectar posibles errores.
 
-## 🛠️ Tecnologías y herramientas
+##  Tecnologías y herramientas
 
 | Tecnología o herramienta | Uso en el proyecto |
 |---|---|
