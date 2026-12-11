@@ -139,27 +139,6 @@ El proyecto se desarrollará por fases. El orden podrá adaptarse según las nec
 7. **Monitorización:** configurar Uptime Kuma, las comprobaciones y las notificaciones por correo.
 8. **Pruebas y correcciones:** verificar cada requisito, solucionar errores y guardar evidencias.
 9. **Documentación final:** actualizar la memoria del proyecto y preparar los resultados y la presentación.
-
-##  Seguimiento semanal
-
-Este repositorio se actualizará semana a semana para dejar constancia del trabajo realizado. En la carpeta `seguimiento/` se añadirá un archivo por cada semana con:
-
-- Tareas realizadas.
-- Cambios en el diseño o en la infraestructura.
-- Servicios configurados y pruebas efectuadas.
-- Problemas encontrados y cómo se han solucionado.
-- Tareas pendientes para la siguiente semana.
-
-Los cambios también quedarán reflejados en el historial de GitHub mediante mensajes de confirmación (*commits*) claros, por ejemplo: `Semana 1: documentación inicial y diseño de red`.
-
-##  Estado actual
-
-**Proyecto en desarrollo.** La documentación y el diseño inicial están en preparación. Ya se han trabajado los wireframes de las páginas previstas y se continúa concretando la arquitectura, la distribución de servicios y el aislamiento del honeypot. La implementación de las máquinas virtuales y las pruebas se irán incorporando a este repositorio conforme se completen.
-
-##  Aviso
-
-CyberTrap es un proyecto educativo realizado en un entorno virtual y controlado. Las pruebas de ciberseguridad se harán únicamente sobre las máquinas y servicios preparados para el proyecto, no sobre sistemas ajenos.
-
 ---
 
 <p align="center"><strong>CyberTrap · Proyecto de síntesis SMX2
