@@ -1,4 +1,4 @@
-# 🛡️ CyberTrap
+#  CyberTrap
 
 <p align="center">
   <strong>Infraestructura informática virtual, servicios de red y ciberseguridad</strong><br>
