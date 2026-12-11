@@ -162,4 +162,4 @@ CyberTrap es un proyecto educativo realizado en un entorno virtual y controlado.
 
 ---
 
-<p align="center"><strong>CyberTrap · Proyecto de síntesis SMX</strong><br>Documentando cada paso, desde el diseño hasta las pruebas finales. 🚀</p>
+<p align="center"><strong>CyberTrap · Proyecto de síntesis SMX2
