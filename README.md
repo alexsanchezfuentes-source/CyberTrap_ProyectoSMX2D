@@ -11,9 +11,9 @@
   <img src="https://img.shields.io/badge/diseño-Cisco%20Packet%20Tracer-informational" alt="Diseño: Cisco Packet Tracer">
 </p>
 
-## 📌 ¿Qué es CyberTrap?
+##  ¿Qué es CyberTrap?
 
-**CyberTrap** es un proyecto de síntesis de SMX en el que diseñaremos y montaremos una pequeña infraestructura informática que simula el entorno tecnológico de una empresa. El proyecto combina equipos cliente, servidores, servicios de red, una página web corporativa y herramientas de monitorización y ciberseguridad.
+**CyberTrap** es un proyecto de SMX2 en el que diseñaremos y montaremos una pequeña infraestructura informática que simula el entorno tecnológico de una empresa. El proyecto combina equipos cliente, servidores, servicios de red, una página web corporativa y herramientas de monitorización y ciberseguridad.
 
 El objetivo es construir un entorno virtual funcional, documentar su configuración y comprobar mediante pruebas que los servicios funcionan correctamente y que los equipos están protegidos mediante una separación adecuada de la red.
 
@@ -24,7 +24,7 @@ El proyecto tendrá dos partes principales:
 
 > **Importante:** este repositorio se actualizará durante el desarrollo. La arquitectura y la distribución definitiva de algunos servicios se podrán ajustar según las pruebas, los recursos disponibles y las indicaciones del profesor.
 
-## 🎯 Objetivos
+##  Objetivos
 
 - Diseñar una red para una empresa virtual y representar su estructura.
 - Crear y configurar máquinas virtuales para los diferentes puestos y servidores.
@@ -37,7 +37,7 @@ El proyecto tendrá dos partes principales:
 - Separar el honeypot de la red habitual de empleados y limitar quién puede acceder a él.
 - Realizar pruebas, guardar evidencias y documentar los resultados.
 
-## 🧩 Componentes del proyecto
+##  Componentes del proyecto
 
 ### 1. Red interna y equipos cliente
 
@@ -72,7 +72,7 @@ También configuraremos avisos por correo electrónico para comunicar las incide
 
 **Para evitar llenar los registros de Cowrie:** las comprobaciones periódicas de disponibilidad del honeypot se realizarán preferentemente mediante ping (ICMP), en lugar de abrir continuamente conexiones SSH al puerto 22. De esta manera, Uptime Kuma podrá comprobar si la máquina está activa sin generar repetidas interacciones SSH en los registros de Cowrie. La comprobación específica del servicio SSH, si finalmente se necesita, se tratará por separado.
 
-## 🏗️ Esquema general
+##  Esquema general
 
 El siguiente dibujo representa la idea general del proyecto. No es todavía el esquema técnico definitivo: las conexiones, segmentos y máquinas virtuales se detallarán en la documentación de diseño.
 
@@ -85,7 +85,7 @@ flowchart LR
     EMP -.->|Sin acceso directo| HONEY
 ```
 
-## 🔐 Seguridad y aislamiento
+##  Seguridad y aislamiento
 
 La seguridad será una parte importante del proyecto. No todos los equipos tendrán que poder comunicarse con todos los servidores.
 
@@ -96,7 +96,7 @@ La seguridad será una parte importante del proyecto. No todos los equipos tendr
 - Se documentarán las conexiones permitidas y las restricciones aplicadas.
 - No se publicarán contraseñas, claves privadas, tokens ni otros datos de acceso en este repositorio.
 
-## 🧪 Pruebas y validación
+##  Pruebas y validación
 
 Cuando los servicios estén configurados, realizaremos pruebas para verificar su funcionamiento. Entre otras, se comprobará lo siguiente:
 
@@ -126,7 +126,7 @@ Guardaremos capturas y resultados para justificar las pruebas realizadas y detec
 | Cowrie | Honeypot para registrar interacciones con el servicio simulado. |
 | Uptime Kuma | Monitorización de disponibilidad y avisos. |
 
-## 📂 Organización del repositorio
+##  Organización del repositorio
 
 La idea es mantener los archivos ordenados para que sea fácil encontrar la documentación, las configuraciones y las evidencias del proyecto. La estructura se irá ampliando a medida que avancemos.
 
@@ -148,7 +148,7 @@ CyberTrap/
     └── ...
 ```
 
-## 📅 Plan de trabajo
+##  Plan de trabajo
 
 El proyecto se desarrollará por fases. El orden podrá adaptarse según las necesidades y las correcciones que recibamos.
 
@@ -162,7 +162,7 @@ El proyecto se desarrollará por fases. El orden podrá adaptarse según las nec
 8. **Pruebas y correcciones:** verificar cada requisito, solucionar errores y guardar evidencias.
 9. **Documentación final:** actualizar la memoria del proyecto y preparar los resultados y la presentación.
 
-## 🔄 Seguimiento semanal
+##  Seguimiento semanal
 
 Este repositorio se actualizará semana a semana para dejar constancia del trabajo realizado. En la carpeta `seguimiento/` se añadirá un archivo por cada semana con:
 
@@ -174,11 +174,11 @@ Este repositorio se actualizará semana a semana para dejar constancia del traba
 
 Los cambios también quedarán reflejados en el historial de GitHub mediante mensajes de confirmación (*commits*) claros, por ejemplo: `Semana 1: documentación inicial y diseño de red`.
 
-## 📍 Estado actual
+##  Estado actual
 
 **Proyecto en desarrollo.** La documentación y el diseño inicial están en preparación. Ya se han trabajado los wireframes de las páginas previstas y se continúa concretando la arquitectura, la distribución de servicios y el aislamiento del honeypot. La implementación de las máquinas virtuales y las pruebas se irán incorporando a este repositorio conforme se completen.
 
-## ⚠️ Aviso
+##  Aviso
 
 CyberTrap es un proyecto educativo realizado en un entorno virtual y controlado. Las pruebas de ciberseguridad se harán únicamente sobre las máquinas y servicios preparados para el proyecto, no sobre sistemas ajenos.
 
