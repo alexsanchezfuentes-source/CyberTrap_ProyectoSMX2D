@@ -126,28 +126,6 @@ Guardaremos capturas y resultados para justificar las pruebas realizadas y detec
 | Cowrie | Honeypot para registrar interacciones con el servicio simulado. |
 | Uptime Kuma | Monitorización de disponibilidad y avisos. |
 
-##  Organización del repositorio
-
-La idea es mantener los archivos ordenados para que sea fácil encontrar la documentación, las configuraciones y las evidencias del proyecto. La estructura se irá ampliando a medida que avancemos.
-
-```text
-CyberTrap/
-├── README.md
-├── documentacion/
-│   ├── PDP/
-│   ├── diseno-red/
-│   └── wireframes/
-├── packet-tracer/
-├── configuraciones/
-├── pruebas/
-│   ├── capturas/
-│   └── resultados/
-└── seguimiento/
-    ├── semana-01.md
-    ├── semana-02.md
-    └── ...
-```
-
 ##  Plan de trabajo
 
 El proyecto se desarrollará por fases. El orden podrá adaptarse según las necesidades y las correcciones que recibamos.
